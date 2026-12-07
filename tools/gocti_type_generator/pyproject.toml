@@ -13,7 +13,7 @@ license = {text  = "Apache 2.0"}
 version = "0.98.0"
 dependencies = [
     "python-dotenv",
-    "pycti==7.261204.1",
+    "pycti==7.261207.0",
     "rich",
 ]
 
