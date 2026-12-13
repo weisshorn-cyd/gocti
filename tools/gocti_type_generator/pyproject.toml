@@ -10,10 +10,10 @@ authors = [
 description = "Generator tool for GoCTI."
 readme = "README.md"
 license = {text  = "Apache 2.0"}
-version = "0.98.0"
+version = "0.99.0"
 dependencies = [
     "python-dotenv",
-    "pycti==7.261207.0",
+    "pycti==7.261210.0",
     "rich",
 ]
 
